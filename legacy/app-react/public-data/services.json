@@ -1,0 +1,536 @@
+{
+  "_comentario": "Precios en CLP. Tallas en orden Ss, S, M, L, XL, XxL. Duraciones en minutos (estimadas). Los valores intermedios por talla están interpolados linealmente: ajústalos libremente.",
+  "sizes": [
+    {
+      "id": "Ss",
+      "label": "Ss",
+      "help": "Bajo la oreja"
+    },
+    {
+      "id": "S",
+      "label": "S",
+      "help": "Cuello o clavícula"
+    },
+    {
+      "id": "M",
+      "label": "M",
+      "help": "Hombros"
+    },
+    {
+      "id": "L",
+      "label": "L",
+      "help": "Media espalda"
+    },
+    {
+      "id": "XL",
+      "label": "XL",
+      "help": "Cintura"
+    },
+    {
+      "id": "XxL",
+      "label": "XxL",
+      "help": "Zona lumbar o caderas"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cortes",
+      "name": "Cortes",
+      "services": [
+        {
+          "id": "corte-femenino",
+          "name": "Corte femenino",
+          "priceType": "fixed",
+          "price": 12000,
+          "duration": 45
+        },
+        {
+          "id": "corte-masculino",
+          "name": "Corte masculino",
+          "priceType": "fixed",
+          "price": 12000,
+          "duration": 45
+        },
+        {
+          "id": "corte-nino",
+          "name": "Corte niño/niña",
+          "priceType": "fixed",
+          "price": 12000,
+          "duration": 45
+        }
+      ]
+    },
+    {
+      "id": "caballeros",
+      "name": "Caballeros",
+      "services": [
+        {
+          "id": "cab-lavado",
+          "name": "Lavado",
+          "priceType": "fixed",
+          "price": 2000,
+          "duration": 10
+        },
+        {
+          "id": "cab-premium",
+          "name": "Corte Premium",
+          "priceType": "fixed",
+          "price": 35000,
+          "duration": 60,
+          "note": "Incluye corte, cejas, barba, lavado, depilación de nariz, vapor de ozono y limpieza."
+        },
+        {
+          "id": "cab-barba",
+          "name": "Perfilado de barba",
+          "priceType": "fixed",
+          "price": 6000,
+          "duration": 15
+        },
+        {
+          "id": "cab-cejas",
+          "name": "Perfilado de cejas",
+          "priceType": "fixed",
+          "price": 4000,
+          "duration": 15
+        },
+        {
+          "id": "cab-rizos",
+          "name": "Rizos",
+          "priceType": "from",
+          "price": 35000,
+          "duration": 120,
+          "note": "Precio final según evaluación."
+        },
+        {
+          "id": "cab-alisado",
+          "name": "Alisado",
+          "priceType": "from",
+          "price": 35000,
+          "duration": 120,
+          "note": "Precio final según evaluación."
+        },
+        {
+          "id": "cab-tinte",
+          "name": "Tinte",
+          "priceType": "from",
+          "price": 25000,
+          "duration": 60,
+          "note": "Precio final según evaluación."
+        },
+        {
+          "id": "cab-mechas",
+          "name": "Mechas",
+          "priceType": "from",
+          "price": 40000,
+          "duration": 120,
+          "note": "Precio final según evaluación."
+        }
+      ]
+    },
+    {
+      "id": "dama-basicos",
+      "name": "Dama – Básicos",
+      "services": [
+        {
+          "id": "dama-lavado",
+          "name": "Lavado normal",
+          "priceType": "fixed",
+          "price": 5000,
+          "duration": 20
+        },
+        {
+          "id": "dama-lavado-detox",
+          "name": "Lavado detox",
+          "priceType": "fixed",
+          "price": 8000,
+          "duration": 30
+        },
+        {
+          "id": "dama-lavado-especial",
+          "name": "Lavado especial",
+          "priceType": "fixed",
+          "price": 10000,
+          "duration": 30
+        },
+        {
+          "id": "dama-cejas",
+          "name": "Cejas",
+          "priceType": "fixed",
+          "price": 6000,
+          "duration": 20
+        },
+        {
+          "id": "dama-cejas-henna",
+          "name": "Cejas con henna o diseño con henna",
+          "priceType": "fixed",
+          "price": 12000,
+          "duration": 30
+        },
+        {
+          "id": "dama-tintura",
+          "name": "Aplicación de tintura",
+          "priceType": "fixed",
+          "price": 15000,
+          "duration": 60,
+          "note": "Aplicación de tu propio producto."
+        },
+        {
+          "id": "dama-rizos",
+          "name": "Rizos",
+          "priceType": "from",
+          "price": 40000,
+          "duration": 150,
+          "note": "Precio final según evaluación."
+        }
+      ]
+    },
+    {
+      "id": "secado",
+      "name": "Secado",
+      "note": "Incluye lavado y peinado básico.",
+      "services": [
+        {
+          "id": "secado",
+          "name": "Secado",
+          "priceType": "size",
+          "prices": [
+            10000,
+            12000,
+            15000,
+            18000,
+            20000,
+            22000
+          ],
+          "durations": [
+            30,
+            30,
+            45,
+            45,
+            60,
+            60
+          ],
+          "note": "Incluye lavado y peinado básico."
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "name": "Color",
+      "services": [
+        {
+          "id": "retoque-raiz",
+          "name": "Retoque de raíz",
+          "priceType": "size",
+          "prices": [
+            35000,
+            40000,
+            45000,
+            50000,
+            55000,
+            60000
+          ],
+          "durations": [
+            90,
+            105,
+            120,
+            120,
+            135,
+            150
+          ]
+        },
+        {
+          "id": "tinte-global",
+          "name": "Tinte global",
+          "priceType": "size",
+          "prices": [
+            35000,
+            44000,
+            53000,
+            62000,
+            71000,
+            80000
+          ],
+          "durations": [
+            120,
+            135,
+            150,
+            150,
+            165,
+            180
+          ]
+        },
+        {
+          "id": "mechas",
+          "name": "Mechas",
+          "priceType": "size",
+          "prices": [
+            50000,
+            64000,
+            78000,
+            92000,
+            106000,
+            120000
+          ],
+          "durations": [
+            150,
+            165,
+            180,
+            210,
+            225,
+            240
+          ]
+        },
+        {
+          "id": "mechas-fondo",
+          "name": "Mechas + fondo",
+          "priceType": "size",
+          "durations": [
+            180,
+            195,
+            210,
+            240,
+            255,
+            270
+          ],
+          "variants": [
+            {
+              "id": "elgon-davines",
+              "label": "Elgon/Davines",
+              "prices": [
+                50000,
+                64000,
+                78000,
+                92000,
+                106000,
+                120000
+              ]
+            },
+            {
+              "id": "wella",
+              "label": "Premium Wella",
+              "prices": [
+                70000,
+                92000,
+                114000,
+                136000,
+                158000,
+                180000
+              ]
+            }
+          ]
+        },
+        {
+          "id": "balayage",
+          "name": "Balayage & Babylight",
+          "priceType": "size",
+          "durations": [
+            180,
+            210,
+            225,
+            255,
+            270,
+            300
+          ],
+          "variants": [
+            {
+              "id": "elgon-davines",
+              "label": "Elgon/Davines",
+              "prices": [
+                55000,
+                74000,
+                93000,
+                112000,
+                131000,
+                150000
+              ]
+            },
+            {
+              "id": "wella",
+              "label": "Premium Wella",
+              "prices": [
+                80000,
+                104000,
+                128000,
+                152000,
+                176000,
+                200000
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alisados",
+      "name": "Alisados",
+      "promo": true,
+      "services": [
+        {
+          "id": "keraliss",
+          "name": "Keraliss / Fullcacao",
+          "priceType": "size",
+          "prices": [
+            30000,
+            40000,
+            50000,
+            60000,
+            70000,
+            80000
+          ],
+          "durations": [
+            120,
+            150,
+            165,
+            195,
+            210,
+            240
+          ],
+          "note": "Dura de 2 a 3 meses."
+        },
+        {
+          "id": "coffee-premium",
+          "name": "Coffee Premium (Richie/Masmellow)",
+          "priceType": "size",
+          "prices": [
+            45000,
+            56000,
+            67000,
+            78000,
+            89000,
+            100000
+          ],
+          "durations": [
+            120,
+            150,
+            165,
+            195,
+            210,
+            240
+          ]
+        },
+        {
+          "id": "sic-technology",
+          "name": "Sic Technology",
+          "priceType": "size",
+          "prices": [
+            35000,
+            45000,
+            55000,
+            65000,
+            75000,
+            85000
+          ],
+          "durations": [
+            120,
+            150,
+            165,
+            195,
+            210,
+            240
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tratamientos",
+      "name": "Tratamientos",
+      "services": [
+        {
+          "id": "hidrataciones",
+          "name": "Hidrataciones",
+          "priceType": "size",
+          "prices": [
+            30000,
+            36000,
+            42000,
+            48000,
+            54000,
+            60000
+          ],
+          "durations": [
+            45,
+            60,
+            60,
+            75,
+            75,
+            90
+          ]
+        },
+        {
+          "id": "boost21",
+          "name": "Boost21 (Ledman)",
+          "priceType": "size",
+          "prices": [
+            25000,
+            30000,
+            35000,
+            40000,
+            45000,
+            50000
+          ],
+          "durations": [
+            45,
+            60,
+            60,
+            75,
+            75,
+            90
+          ]
+        },
+        {
+          "id": "corte-bordado",
+          "name": "Corte bordado",
+          "priceType": "size",
+          "prices": [
+            18000,
+            20000,
+            23000,
+            25000,
+            28000,
+            30000
+          ],
+          "durations": [
+            45,
+            45,
+            60,
+            60,
+            75,
+            75
+          ],
+          "note": "Elimina puntas abiertas sin perder largo."
+        }
+      ]
+    },
+    {
+      "id": "especiales",
+      "name": "Especiales de color",
+      "note": "Precio a cotizar. Se paga un abono del 30% después de confirmar la cotización.",
+      "services": [
+        {
+          "id": "babylight",
+          "name": "Babylight",
+          "priceType": "quote",
+          "note": "Envíanos tu foto actual y una de referencia."
+        },
+        {
+          "id": "ombre",
+          "name": "Ombré",
+          "priceType": "quote",
+          "note": "Envíanos tu foto actual y una de referencia."
+        },
+        {
+          "id": "brulee",
+          "name": "Brulée",
+          "priceType": "quote",
+          "note": "Envíanos tu foto actual y una de referencia."
+        },
+        {
+          "id": "fantasia",
+          "name": "Tonos fantasía",
+          "priceType": "quote",
+          "note": "Envíanos tu foto actual y una de referencia."
+        }
+      ]
+    }
+  ]
+}

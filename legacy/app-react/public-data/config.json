@@ -1,0 +1,19 @@
+{
+  "_comentario": "Configuración por defecto (se usa si Supabase no está configurado; con Supabase, la tabla settings/working_hours tiene prioridad). Días: 0=domingo ... 6=sábado. Horas en formato HH:MM.",
+  "promoActive": true,
+  "promoText": "Alisados profesionales 20% OFF – Promoción de invierno",
+  "promoPercent": 20,
+  "hoursText": "Lun a Sáb – consultar",
+  "slotMinutes": 15,
+  "minLeadMinutes": 60,
+  "bookingWindowDays": 60,
+  "workingHours": [
+    { "weekday": 0, "open": false, "start": "10:00", "end": "19:00", "lunchStart": null, "lunchEnd": null },
+    { "weekday": 1, "open": true, "start": "10:00", "end": "19:00", "lunchStart": "14:00", "lunchEnd": "15:00" },
+    { "weekday": 2, "open": true, "start": "10:00", "end": "19:00", "lunchStart": "14:00", "lunchEnd": "15:00" },
+    { "weekday": 3, "open": true, "start": "10:00", "end": "19:00", "lunchStart": "14:00", "lunchEnd": "15:00" },
+    { "weekday": 4, "open": true, "start": "10:00", "end": "19:00", "lunchStart": "14:00", "lunchEnd": "15:00" },
+    { "weekday": 5, "open": true, "start": "10:00", "end": "19:00", "lunchStart": "14:00", "lunchEnd": "15:00" },
+    { "weekday": 6, "open": true, "start": "10:00", "end": "17:00", "lunchStart": "14:00", "lunchEnd": "15:00" }
+  ]
+}
