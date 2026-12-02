@@ -3,16 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amanas Salón de Belleza | Peluquería en Los Andes – Reserva tu hora</title>
-<meta name="description" content="Amanas Salón de Belleza en Los Andes. Cortes, alisados, mechas, balayage, tintes y tratamientos con Yunior Amanas. Reserva tu hora online en 1 minuto.">
+<title>Peluquería en Los Andes | Amanas Salón de Belleza – Mechas, Balayage y Alisados</title>
+<meta name="description" content="Amanas, peluquería en Los Andes con Yunior Amanas: más de 22 años de experiencia en mechas, balayage, tintes, alisados y cortes. Marcas Wella, Elgon y Davines. Reserva online tu hora.">
 <meta name="theme-color" content="#faf7f2">
 <link rel="canonical" href="https://salonamanas.cl/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
-<meta property="og:title" content="Amanas Salón de Belleza | Reserva tu hora">
+<meta property="og:title" content="Amanas – Peluquería en Los Andes | Reserva tu hora">
 <meta property="og:description" content="Invierte en tu cabello, es la corona que nunca te quitas.">
 <meta property="og:url" content="https://salonamanas.cl/">
 <meta property="og:image" content="https://salonamanas.cl/images/salon.jpg">
+<meta property="og:site_name" content="Amanas Salón de Belleza">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="geo.region" content="CL-VS">
+<meta name="geo.placename" content="Los Andes">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,10 +26,16 @@
 {
   "@context": "https://schema.org",
   "@type": "HairSalon",
+  "@id": "https://salonamanas.cl/#salon",
   "name": "Amanas Salón de Belleza",
+  "alternateName": "Salón Amanas",
+  "description": "Peluquería en Los Andes especializada en mechas, balayage, tintes, alisados y cortes, con Yunior Amanas, estilista y colorista con más de 22 años de experiencia.",
+  "slogan": "Invierte en tu cabello, es la corona que nunca te quitas.",
   "url": "https://salonamanas.cl/",
+  "logo": "https://salonamanas.cl/images/logo.png",
   "image": "https://salonamanas.cl/images/salon.jpg",
   "telephone": "+56975428530",
+  "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "O'Higgins 400, Galería Cordillera 1, local 2",
@@ -33,8 +43,22 @@
     "addressRegion": "Valparaíso",
     "addressCountry": "CL"
   },
-  "sameAs": ["https://www.instagram.com/salonamanas/"],
-  "potentialAction": { "@type": "ReserveAction", "target": "https://salonamanas.setmore.com/yuniorjose" }
+  "areaServed": ["Los Andes", "San Esteban", "Calle Larga", "Rinconada", "San Felipe"],
+  "sameAs": ["https://www.instagram.com/salonamanas/", "https://salonamanas.setmore.com/yuniorjose"],
+  "employee": {
+    "@type": "Person",
+    "name": "Yunior José Piña Amanas",
+    "alternateName": "Yunior Amanas",
+    "jobTitle": "Estilista y colorista",
+    "knowsAbout": ["Colorimetría", "Mechas", "Balayage", "Babylights", "Alisados", "Cortes de cabello"]
+  },
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mechas y balayage en Los Andes"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Alisados en Los Andes"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tintes y retoque de raíz"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cortes de cabello para mujer, hombre y niños"}}
+  ],
+  "potentialAction": {"@type": "ReserveAction", "target": "https://salonamanas.setmore.com/yuniorjose"}
 }
 </script>
 </head>
@@ -58,8 +82,8 @@
   <!-- PORTADA -->
   <section class="hero wrap">
     <div class="hero-text">
-      <p class="eyebrow">Peluquería en Los Andes</p>
-      <h1>Invierte en tu cabello, es la corona que nunca te quitas.</h1>
+      <h1 class="eyebrow">Amanas · Peluquería en Los Andes</h1>
+      <p class="h1">Invierte en tu cabello, es la corona que nunca te quitas.</p>
       <p class="lead">Cortes, alisados, mechas, balayage y tratamientos con <strong>Yunior Amanas</strong>, estilista y colorista con más de 22 años de experiencia.</p>
       <div class="hero-actions">
         <a class="btn btn-lg" href="#reservar" data-reservar>Reservar mi hora</a>
@@ -68,7 +92,7 @@
       <p class="hint">Reservas online las 24 horas · Confirmación inmediata por email</p>
     </div>
     <figure class="hero-img">
-      <img src="images/salon.jpg" alt="Interior de Amanas Salón de Belleza en Los Andes" width="1600" height="1200">
+      <img src="images/salon.jpg" alt="Interior de Amanas, peluquería en el centro de Los Andes" width="1600" height="1200">
     </figure>
   </section>
 
@@ -144,16 +168,31 @@
   </section>
 
   <!-- SOBRE YUNIOR -->
-  <section class="section">
+  <section id="yunior" class="section">
     <div class="wrap about">
-      <img src="images/yunior.jpg" alt="Yunior Amanas, estilista y colorista" width="1296" height="864" loading="lazy">
-      <div>
-        <p class="eyebrow">Tu estilista</p>
-        <h2>Yunior Amanas</h2>
-        <p>Estilista y colorista especializado en colorimetría, mechas y alisados, con resultados personalizados y cuidado premium para tu cabello.</p>
-        <p>Trabajamos con marcas profesionales: <strong>Wella, Elgon, Davines y Salerm</strong>.</p>
-        <a class="btn" href="#reservar" data-reservar>Reservar con Yunior</a>
+      <div class="story">
+        <p class="eyebrow">El mejor de Los Andes</p>
+        <h2>Yunior Amanas, más de 22 años transformando cabellos</h2>
+        <p>Yunior José Piña Amanas es estilista y colorista, y lleva más de dos décadas dedicado a lo que más le apasiona: lograr que cada persona salga del salón sintiéndose segura y feliz con su cabello.</p>
+        <p>Su especialidad es el <strong>color</strong>: mechas, balayage, babylights y tintes personalizados, junto con <strong>alisados</strong> y tratamientos que devuelven la vida y el brillo al cabello. Cada servicio parte con un diagnóstico honesto, para recomendarte lo que de verdad le hace bien a tu pelo.</p>
+        <p>De esa pasión nació <strong>Amanas Salón de Belleza</strong>, en pleno centro de Los Andes. Aquí trabajamos solo con marcas profesionales (<strong>Wella, Elgon, Davines y Salerm</strong>) porque creemos en una idea simple: <em>invierte en tu cabello, es la corona que nunca te quitas.</em></p>
+        <ul class="stats">
+          <li><strong>22+</strong><span>años de experiencia</span></li>
+          <li><strong>4,9 ★</strong><span>valoración de clientes</span></li>
+          <li><strong>100%</strong><span>marcas profesionales</span></li>
+        </ul>
       </div>
+
+      <aside class="contact-card" aria-label="Contacto de Yunior Amanas">
+        <h3>Contacto</h3>
+        <ul class="contact">
+          <li><span>WhatsApp</span><a href="https://wa.me/56975428530" target="_blank" rel="noopener">+56 9 7542 8530</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/salonamanas/" target="_blank" rel="noopener">@salonamanas</a></li>
+          <li><span>Dirección</span>O'Higgins 400, Galería Cordillera 1, local 2, Los Andes</li>
+        </ul>
+        <a class="btn" href="#reservar" data-reservar>Reservar con Yunior</a>
+        <a class="btn btn-ghost" href="https://wa.me/56975428530?text=Hola%20Yunior%2C%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </aside>
     </div>
   </section>
 
@@ -163,12 +202,12 @@
       <p class="eyebrow center">Resultados reales</p>
       <h2 class="center">Nuestros trabajos</h2>
       <div class="gallery">
-        <img src="images/trabajo1.jpg" alt="Trabajo de Amanas: mechas" loading="lazy">
-        <img src="images/trabajo2.jpg" alt="Trabajo de Amanas" loading="lazy">
-        <img src="images/trabajo3.jpg" alt="Trabajo de Amanas" loading="lazy">
-        <img src="images/trabajo4.jpg" alt="Trabajo de Amanas" loading="lazy">
-        <img src="images/trabajo5.jpg" alt="Trabajo de Amanas" loading="lazy">
-        <img src="images/trabajo6.jpg" alt="Trabajo de Amanas" loading="lazy">
+        <img src="images/trabajo1.jpg" alt="Mechas en Los Andes – trabajo de Amanas" loading="lazy">
+        <img src="images/trabajo2.jpg" alt="Balayage con ondas – Amanas, peluquería en Los Andes" loading="lazy">
+        <img src="images/trabajo3.jpg" alt="Corte en capas – Amanas Los Andes" loading="lazy">
+        <img src="images/trabajo4.jpg" alt="Rizos – Amanas Salón de Belleza" loading="lazy">
+        <img src="images/trabajo5.jpg" alt="Corte masculino con color – Amanas Los Andes" loading="lazy">
+        <img src="images/trabajo6.jpg" alt="Balayage rubio – Amanas, peluquería en Los Andes" loading="lazy">
       </div>
       <p class="center"><a class="link" href="https://www.instagram.com/salonamanas/" target="_blank" rel="noopener">Ver más en Instagram @salonamanas →</a></p>
     </div>
